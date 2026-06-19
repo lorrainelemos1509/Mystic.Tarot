@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✦ Mystic.Tarot ✦</title>
+    <link rel="stylesheet" href="src/css/style.css"> <!--Liga html com css-->
+    <link rel="preconnect" href="https://fonts.googleapis.com"> <!--Instala a fonte-->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="caixa-cabecalho">
+            <p class="decoracao">
+                ✧ ❋ ✧ ❋ ✧
+            </p>
+            <h2>Bem-Vindo a seção "Arcanos pessoais"!</h2>
+            <p class="subtitulo">
+                Descubra a carta que reflete sua essência, <br>
+                seus desafios e o caminho da sua jornada.
+            </p>
+        </div>
+    </header>
+
+    <section class="home">
+        <div class="caixa">
+            <p class="simbolo">✧ ❋ ✧</p>
+
+            <h2> ✦ ─────── O que são os Arcanos Pessoais? ─────── ✦ </h2>
+
+            <p class="p-home">
+                O arcano pessoal é uma carta do Tarot, dentre os 22 Arcanos Maiores,
+                que funciona como um "código" ou mapa de autoconhecimento. Ele é
+                calculado a partir da sua data de nascimento, servindo para revelar
+                situações, principais desafios, talentos, padrões de comportamento e
+                propósito de vida. </p> <br>
+
+            <p class="p-home">
+                <br> COMO FUNCIONA: <br>
+                <br> O Arcano Pessoal é o mesmo desde o seu nascimento, o acompanhando
+                por toda a sua jornada. <br>
+
+                <br>O cálculo utiliza a numerologia e a sabedoria da Cabala para
+                transformar números em um valor final entre 1 e 22.
+            </p> <br>
+        </div>
+
+        <div class="caixa">
+
+            <p class="simbolo">✧ ❋ ✧</p>
+
+            <h2> ✧ CALCULE O SEU ARCANO PESSOAL ✧ </h2>
+
+            <p class="p-home">
+                Digite sua data de nascimento:
+            </p>
+
+            <input type="date" id="dataNascimento"> <!--"input": Campo onde o usuário
+   digita algo. "type="date": Vira um calendário.-->
+
+            <br><br>
+
+            <button id="calcularArcano">
+                ✧ Revelar Arcano ✧
+            </button>
+        </div>
+
+        <div class="caixa resultado">
+
+            <p class="simbolo">✧ ❋ ✧</p>
+
+            <div class="carta-balanco">
+                <img id="imagem-arcano">
+            </div>
+
+            <h2 id="nome-arcano">
+                Seu Arcano aparecerá aqui.
+            </h2>
+
+            <p id="descricao-Arcano"></p>
+
+        </div>
+
+    </section>
+
+    <footer class="rodape">
+
+        <p class="simbolo"> ✦ ☽ ✧ ☾ ✦</p>
+        <h2> ✦ Mystic.Tarot ✦ </h2>
+        <div class="subtitulo">
+            As cartas revelam o que a alma já sabe.
+        </div>
+
+        <div class="footer-conteudo">
+
+            <div class="referencias">
+                <a href="https://www.w3schools.com/html/">
+                    <img src="src/img/logo.W3.jpeg">
+                </a>
+
+                <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS/Guides/Animations/Using" target="_blank">
+                    <img src="src/img/logo.mdn.jpeg">
+                </a>
+
+                <a href="https://www.focusesoterismo.com.br/">
+                    <img src="src/img/logo.focus.jpeg">
+                </a>
+
+                <a href="https://www.personare.com.br/astrologia/mapa-astral?tm=tt&ap=gads&aaid=ada9OVCiM4aHO&utm_source=google&utm_medium=cpc&utm_campaign=pareto.ac.gsn.brand.br.Institucional&utm_term=pareto.AG.Institucional&gad_source=1&gad_campaignid=8090663274&gbraid=0AAAAAD_VUsbc1qrfbn_xjC94QY86xUQF8&gclid=Cj0KCQjwrs7RBhDuARIsAIVfBD3ra0kN3_r5q_2Pcb5-gTQAX59umHpxwUNTK9tW3tevP3Iu5RaK1ooaAjDmEALw_wcB"
+                    target="_blank">
+                    <img src="src/img/logo.personare.jpeg">
+            </div>
+
+            <div class="informacoes">
+                <h3>Desenvolvido por <br>
+                    Lorraine Lemos </h3>
+                <h4>✦ contato ✦<br>
+                    Lorrainelemos1509@gmail.com </h4>
+            </div>
+
+        </div>
+
+        <div class="data">
+            <h4> © 2026 | @ Mystic.tarot</h4>
+        </div>
+    </footer>
+
+    <audio id="musica" loop>
+        <source src="src/audio/musica.principal.mp3" type="audio/mpeg">
+    </audio>
+
+<audio id="som-arcano">
+    <source src="src/audio/som.magia.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="som-carta">
+    <source src="src/audio/som.carta.mp3" type="audio/mpeg">
+</audio>
+
+    <script src="src/js/script.js"></script>
+
+</body>
+
+</html>

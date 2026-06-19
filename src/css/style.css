@@ -1,0 +1,503 @@
+/* Começa css do index.html: */
+
+body.landing {
+  margin: 0;
+  min-height: 100vh;
+  background-image: url("../img/baixados\ \(3\).jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  font-family: "Cinzel", serif;
+  font-size: 5rem;
+  color: #f0d174;
+  margin-bottom: 0;
+}
+
+button,
+input[type="date"] {
+  font-family: "Cinzel", serif;
+  color: #f0d174;
+  background-color: rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 0 20px rgba(14, 14, 13, 0.918);
+}
+
+button {
+  border-radius: 30px;
+  padding: 15px 40px;
+  border: 2px solid #f0d174;
+  font-size: 1.2rem;
+}
+
+button:hover,
+input[type="date"]:hover {
+  background-color: #f0d174;
+  color: black;
+  transform: scale(1.05);
+}
+
+
+p {
+  font-size: 1.5rem;
+  color: #f0d174;
+  font-family: "Cinzel", serif;
+  text-align: center;
+  margin-top: 5px;
+  margin-bottom: 20px;
+}
+
+.index {
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.35);
+  padding: 50px;
+  border-radius: 20px;
+  backdrop-filter: blur(3px);
+}
+
+/* CSS das nuvens */
+.entrada {
+  position: relative;
+  /* Todas as coisas que estiverem com posição relativa vão usar essa caixa de referência.*/
+  display: inline-block;
+  /* Faz a caixa ter só o tamanho necessário.*/
+}
+
+.nuvem {
+  position: absolute;
+  /*Deixa a imagem em cima do botão.*/
+  top: 50%;
+  /* Coloca a nuvem no meio vertical do container.*/
+  transform: translateY(-50%);
+  /* Serve para centralizar verticalmente.*/
+  z-index: 10;
+  /*Controla quem fica na frente, quanto maior o número, mais na frente.*/
+  pointer-events: none;
+  /* Não deixa a nuvem bloquear o clique do mouse.*/
+  animation-duration: 6s;
+  animation-fill-mode: forwards;
+  /* Evita que a nuvem volte para o começo do animação.*/
+}
+
+.nuvem img {
+  width: 550px;
+}
+
+.direita img {
+  transform: scaleX(-1);
+}
+
+.esquerda {
+  left: -350px;
+  animation: abrirEsquerda 10s forwards;
+}
+
+.direita {
+  right: -350px;
+  animation: abrirDireita 10s forwards;
+  transform: translateY(-50%);
+}
+
+@keyframes abrirEsquerda {
+  to {  /* to = estado final da animação.*/
+    transform: translate(-300px, -50%); /* Move a nuvem para a esquerda*/
+    opacity: 0; /* faz ela sumir aos poucos.*/
+  }
+}
+
+@keyframes abrirDireita {
+  to {
+    transform: translate(300px, -50%);
+    opacity: 0;
+  }
+}
+
+/* Começa home.html:*/
+
+/* Cabeçalho :*/
+
+.cabecalho {
+  background-image: url("../img/baixados\ \(3\).jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+  width: 100%;
+  top: 0;
+  left: 0;
+  position: fixed;
+}
+
+.caixa-cabecalho {
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(6px);
+  padding: 20px 40px;
+  border-radius: 20px;
+}
+
+.decoracao {
+  color: #f0d174;
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+}
+
+.titulo {
+  font-family: "Cinzel", serif;
+  position: relative;
+  top: -5px;
+  margin-top: 0;
+}
+
+.subtitulo {
+  color: #f0d174;
+  font-family: "Cinzel", serif;
+  margin-top: -10px;
+  margin-bottom: 20px;
+}
+
+/* Menu:*/
+
+a {
+  text-decoration: none;
+  color: #f0d174;
+  font-family: "Cinzel", serif;
+}
+
+nav {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+body {
+  background-image:
+    url("../img/baixados (3).jpg");
+  background-size: cover;
+  background-position: 50% 170%;
+  background-attachment: fixed;
+  margin: 0;
+  min-height: 100vh;
+}
+
+nav a {
+  padding: 8px 15px;
+  border: 2px solid #f0d174;
+  border-radius: 20px;
+  color: #f0d174;
+  background-color: rgba(0, 0, 0, 0.5);
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background-color: #f0d174;
+  color: black;
+  transform: scale(1.05);
+}
+
+/*Conteúdo: */
+
+.home {
+  max-width: 900px;
+  margin: 350px auto 50px auto;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+}
+
+.caixa {
+  background: radial-gradient(ellipse at center,
+      rgba(68, 68, 109, 0.85) 0%,
+      rgba(0, 0, 20, 0.95) 100%);
+  border: 2px solid #f0d174;
+  border-radius: 20px;
+  backdrop-filter: blur(80px);
+  box-shadow: 0 0 20px rgba(14, 14, 13, 0.918);
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 750px;
+  margin: 40px auto;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeIn 0.8s ease forwards;
+}
+
+h2,
+h3,
+h4 {
+  font-family: "Cinzel", serif;
+  color: #f0d174;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.p-home {
+  font-family: "Cinzel", serif;
+  color: #f0d174;
+  line-height: 1.8;
+  text-align: justify;
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+/*Cartas:*/
+
+.carta-tarot1 {
+  width: 100px;
+  position: absolute;
+  top: -25px;
+  left: -25px;
+  transform: rotate(-10deg);
+  animation: Carta-esquerda 5s ease-in-out infinite;
+}
+
+.carta-tarot2 {
+  width: 100px;
+  position: absolute;
+  bottom: -25px;
+  right: -80px;
+  transform: rotate(10deg);
+  animation: Carta-direita 6s ease-in-out infinite;
+}
+
+@keyframes Carta-esquerda {
+
+  /* Dá nome a animação*/
+  0%,
+  100% {
+    /* 0% é o inicio da animação e 100% o final.*/
+
+    transform: translateX(0px) rotate(-10deg);
+    /* "Transform" é a propriede
+        que modifica o elemento, "translateX" representa o eixo horizontal
+        e o valor é quanto o elemento se move para o lado. "rotate" 
+        é a inclinação da carta e "deg" é quantos graus.*/
+  }
+
+  50% {
+    /* Meio da animação*/
+
+    transform: translateX(15px) rotate(-6deg);
+  }
+}
+
+@keyframes Carta-direita {
+
+  0%,
+  100% {
+    transform: translateX(0px) rotate(10deg);
+  }
+
+  50% {
+    transform: translateX(15px) rotate(6deg);
+  }
+}
+
+/* Começa seção "sobre":*/
+
+.sobre {
+  display: block;
+  padding: 40px 0;
+}
+
+.simbolo {
+  animation: float 1.5s ease-in-out infinite;
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Começa a seção "cartas":*/
+
+/* Caixa fixa:*/
+.titulo-grupo {
+  position: sticky;
+  top: 20px;
+  z-index: 1;
+  max-width: 470px;
+  margin: 30px auto;
+  padding: 10px 20px;
+}
+
+#imagem-carta,
+#imagem-arcano {
+  width: 200px;
+  height: auto;
+  border-radius: 15px;
+  display: block;
+  margin: 0 auto;
+  box-shadow: 0 0 20px rgba(14, 14, 13, 0.918);
+}
+
+
+.container-carrosel {
+  position: relative;
+  z-index: 2;
+}
+
+/* Animação da carta virando:*/
+@keyframes virarCarta {
+
+  0%,
+  100% {
+    transform: rotateY(0deg);
+  }
+
+  50% {
+    transform: rotateY(90deg);
+  }
+}
+
+
+/* Animação da carta balançando:*/
+@keyframes balancar {
+
+  0%,
+  100% {
+    transform: rotate(-2deg);
+  }
+
+  50% {
+    transform: rotate(2deg);
+  }
+}
+
+.virando {
+  animation: virarCarta 0.6s ease;
+  /* ease controla a velocidade*/
+}
+
+.carta-balanco {
+  animation: balancar 4s ease-in-out infinite;
+}
+
+/* Começa a seção "Arcanos Pessoais":*/
+
+/* CSS do calendário:*/
+input[type="date"] {
+  font-size: 1rem;
+  padding: 8px 12px;
+  border: 1px solid #f0d174;
+  border-radius: 6px;
+  margin-top: 30px;
+  transition: 0.3s;
+}
+
+/* Faz a transformação do calendário:*/
+input[type="date"]:hover {
+  background-color: #f0d174;
+  color: black;
+  transform: scale(1.05);
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  /* Seleciona o ícone do calendário*/
+  filter: invert(82%) sepia(35%) saturate(600%) hue-rotate(350deg);
+  /* Filtro para mudar a cor porque o navegador não aceita um comando simples.*/
+  cursor: pointer;
+  /* Faz o mouse virar uma mãozinha*/
+  transition: 0.3s;
+  /* Faz a transição acontecer suave*/
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator:hover {
+  /* Indica que quando o mouse passar por cima */
+  transform: scale(1.1);
+  /* é para aumentar de tamanho em 10%*/
+}
+
+
+input[type="date"]:hover::-webkit-calendar-picker-indicator {
+  /* Indica que quando o mouse passar por cima*/
+  filter: brightness(0);
+  /* é para o ícone ficar preto.*/
+}
+
+/* CSS do rodapé:*/
+
+.rodape {
+  margin-top: 80px;
+  padding: 25px 80px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(10px);
+  color: #f0d174;
+}
+
+.rodape h2 {
+  margin: 5px 0;
+}
+
+.footer-conteudo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  margin-top: 10px;
+  text-align: left;
+}
+
+.referencias {
+  display: grid;
+  grid-template-columns: repeat(2, 100px);
+  gap: 12px;
+  justify-items: center;
+  align-items: center;
+}
+
+.referencias a {
+  transition: 0.3s;
+}
+
+img {
+  width: 90px;
+  height: auto;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.referencias img:hover {
+  transform: scale(1.1);
+}
+
+.informacoes {
+  font-size: 14px;
+  line-height: 1.6;
+  opacity: 0.7;
+}
+
+.data {
+  margin-top: 15px;
+  font-size: 13px;
+  opacity: 0.7;
+}
